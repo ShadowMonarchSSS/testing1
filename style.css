@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Press+Start+2P&display=swap');
+/* the head sidebar */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    position: sticky;
+    background-color:#050b1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:450px;
+}
+
+.name h4 {
+    display: flex;
+    color: white;
+    align-items: center;
+    gap:10px;
+    font-size:18px;
+     font-family: "Press Start 2P", system-ui;
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+}
+ul {
+    display: flex;
+    list-style: none;
+    gap:60px;
+    font-size:14px;
+    color:beige;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.signup {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.Learn {
+    padding:6px;
+    width:110px;
+    background-color:orange;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 100;
+    image-rendering: pixelated;
+    border-radius: 4px;
+    box-shadow: 0px 4px 4px 4px orangered; 
+    cursor: pointer;
+}
+
+li {
+    display: flex;
+    align-items:start;
+    gap:4px;
+    justify-content: center;
+}
+
+
+.landing {
+    background:url(https://i.redd.it/rp8jkpxyylxc1.gif);
+    min-height:90vh;
+    background-size:1390px;
+    align-items: stretch;
+    background-position: stretch;
+}
+
+
+h2 {
+    color: #050b1e;
+    animation: start 1s;
+    animation-iteration-count: infinite;
+    font-size:17px;
+    font-family: "Press Start 2P", system-ui;
+}
+
+.tag img {
+    image-rendering: pixelated;
+    width:300px;
+}
+
+.tag {
+    display: flex;  
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top:190px;
+    left:450px;
+}
+.tag p {
+    font-family: sans-serif;
+    font-weight: bold;
+    line-height: 6;
+    font-size:17px;
+    color:white;
+    text-shadow: 4px 10px 5px black;
+}
+
+.COMPANY {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    left:420px;
+    bottom:40px;
+    gap:40px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.started {
+    padding:12px;
+    width:190px;
+    font-size: 13px;
+    background-color: #ffcc00;
+    border: 4px solid #b8860b;
+    box-shadow: 4px 4px 0 #6b4f00;
+    cursor: pointer;
+    font-family: "Press Start 2P", system-ui;
+}
+
+.grass {
+    position: absolute;
+    top:340px;
+    display: flex;
+}
+
+.grass img {
+    width:345.7px;
+}
+
+.started:hover {
+    background-color: #ffd633;
+  box-shadow: 2px 2px 0 #6b4f00;
+}
+
+@keyframes start {
+
+}
+
+h5 {
+    white-space: nowrap;
+    overflow: hidden;
+    width:0px;
+   animation: typing 5s steps(40, end) forwards; 
+}
+@keyframes typing {
+      from { width: 0; }
+      to { width: 40ch; } 
+}
+
+h5 {
+    font-family: "Press Start 2P", system-ui;
+    font-size:2.3em;
+    width:100px;
+}
+
+.about {
+    position: relative;
+    background-color: #06011A;
+    z-index:-1;
+    margin-top:10px;
+}
+
+.Journey {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    color: white;
+}
+    
+.Journey p {
+    font-family: sans-serif;
+}    
+    
+html {
+cursor: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABFklEQVRYR9WXURLDIAhE6/0PbSdOtUpcd1Gnpv1KGpTHBpCE1/cXq+vrMph7dGvXZTtpfW10DCA5jrH1H0Jhs5E0hnZdCR+vb5S8Nn8mQCeS9BdSalYJqMBjAGzq59xAESN7VFVUgV8AZB/dZBR7QTFDCqGquvUBVVoEtgIwpQRzmANSFHgWQKExHdIrPeuMvQNDarXe6nC/AutgV3JW+6bgqQLeV8FekRtgV+ToDKEKnACYKsfZjjkam7a0ZpYTytwmgainpC3HvwBocgKOxqRjehoR9DFKNFYtOwCGYCszobeCbl26N6yyQ6g8X/Wex/rBPsNEV6qAMaJPMynIHQCoSqS9JSMmwef51LflTgCRszU7DvAGiV6mHWfsaVUAAAAASUVORK5CYII=), auto;}
